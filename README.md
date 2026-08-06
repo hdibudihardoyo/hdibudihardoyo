@@ -1,4 +1,4 @@
-<!-- ================= HEADER ================= -->
+<!-- ================= HEADER ================ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,25:1a0b2e,50:2d1b4e,75:1a0b2e,100:0a0a0f&height=300&section=header&text=Hadi%20Budi%20Hardoyo&fontSize=48&fontColor=e2e8f0&fontAlignY=40&desc=Frontend%20Developer%20%7C%20Indonesia%20%F0%9F%87%AE%F0%9F%87%A9&descSize=18&descAlignY=58&animation=fadeIn&stroke=a78bfa&strokeWidth=1" width="100%" />
 
 <div align="center">
