@@ -1,10 +1,10 @@
-<!-- ================= HEADER ================ -->
+<!-- ================= HEADER ================= -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,25:1a0b2e,50:2d1b4e,75:1a0b2e,100:0a0a0f&height=300&section=header&text=Hadi%20Budi%20Hardoyo&fontSize=48&fontColor=e2e8f0&fontAlignY=40&desc=Frontend%20Developer%20%7C%20Indonesia%20%F0%9F%87%AE%F0%9F%87%A9&descSize=18&descAlignY=58&animation=fadeIn&stroke=a78bfa&strokeWidth=1" width="100%" />
 
 <div align="center">
 
 <a href="https://github.com/hdibudihardoyo">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=60&lines=%3E+crafting+pixel-perfect+UIs+%F0%9F%8E%A8;%3E+turning+Figma+dreams+into+code+%E2%9C%A8;%3E+obsessed+with+smooth+animations+%E2%9A%A1;%3E+React+%C2%B7+TypeScript+%C2%B7+Tailwind" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=a78bfa&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=60&lines=%3E+crafting+pixel-perfect+UIs+%F0%9F%8E%A8;%3E+turning+Figma+dreams+into+code+%E2%9C%A8;%3E+obsessed+with+smooth+animations+%E2%9A%A1;%3E+React+%C2%B7+TypeScript+%C2%B7+Tailwind" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -126,26 +126,7 @@ f208a3d  feat: responsive layout that actually responds
 
 <div align="center">
 
-<!--START_SECTION:waka-snake-->
 <img src="https://raw.githubusercontent.com/hdibudihardoyo/hdibudihardoyo/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-<!--END_SECTION:waka-snake-->
-
-</div>
-
-<br/>
-
-<!-- ================= WAKATIME ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
-
-## ⏱ Weekly Coding Activity
-
-<div align="center">
-
-<!--START_SECTION:waka-->
-```txt
-Belum ada data — muncul otomatis setelah workflow waka-readme.yml berjalan pertama kali
-```
-<!--END_SECTION:waka-->
 
 </div>
 
@@ -199,7 +180,7 @@ Belum ada data — muncul otomatis setelah workflow waka-readme.yml berjalan per
 <a href="mailto:hdibudihardoyo@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://hdibudihardoyo.my.id">
+<a href="https://yourportfolio.com">
   <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
