@@ -201,7 +201,7 @@ Belum ada data — muncul otomatis setelah workflow waka-readme.yml berjalan per
 <a href="mailto:hdibudihardoyo@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://yourportfolio.com">
+<a href="https://hdibudihardoyo.my.id">
   <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
