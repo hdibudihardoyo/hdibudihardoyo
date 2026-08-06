@@ -73,11 +73,43 @@ whoami:
 </div>
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&height=70&section=header&text=GitHub%20Stats&fontSize=28&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=hdibudihardoyo&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=ffffff&count_private=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdibudihardoyo&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=ffffff" height="165"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=hdibudihardoyo&theme=dark&hide_border=true&background=0D1117&stroke=39d353&ring=39d353&fire=39d353&currStreakLabel=ffffff&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff" width="70%"/>
+
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&height=70&section=header&text=Featured%20Projects&fontSize=28&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
+</div>
+
+<div align="center">
+
+<a href="https://github.com/hdibudihardoyo/nfeducation">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hdibudihardoyo&repo=nfeducation&theme=dark&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=ffffff" />
+</a>
+<a href="https://github.com/hdibudihardoyo/sendo-express">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hdibudihardoyo&repo=sendo-express&theme=dark&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=ffffff" />
+</a>
+
+</div>
+
+> Ganti `repo=nfeducation` / `repo=sendo-express` dengan nama repo asli di GitHub-mu supaya card-nya terisi.
+
+<div align="center">
 <img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&height=70&section=header&text=Contribution%20Heatmap&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
 </div>
 
 <div align="center">
-<img src="https://ghchart.rshah.org/FFFFFF/hdibudihardoyo" alt="Hadi Budi Hardoyo's GitHub contribution chart" width="95%"/>
+<img src="https://ghchart.rshah.org/39d353/hdibudihardoyo" alt="Hadi Budi Hardoyo's GitHub contribution chart" width="95%"/>
 </div>
 
 <div align="center">
@@ -111,7 +143,7 @@ whoami:
 <br/>
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=hdibudihardoyo&label=Profile%20Views&color=ffffff&style=for-the-badge&labelColor=0f0c29"/>
+<img src="https://komarev.com/ghpvc/?username=hdibudihardoyo&label=Profile%20Views&color=39d353&style=for-the-badge&labelColor=0f0c29"/>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
