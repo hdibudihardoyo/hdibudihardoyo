@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Hi%20There,%20I'm%20Hadi%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Front-End%20Software%20Developer%20%7C%20Informatics%20Engineering%20Student&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Hi%20There,%20I'm%20Hadi Budi Hardoyo%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Front-End%20Software%20Developer%20%7C%20Informatics%20Engineering%20Student&descAlignY=55&descSize=18" width="100%"/>
 
 <br/>
 
@@ -36,7 +36,7 @@ whoami:
 <div align="center">
 
 ### 💡 Interfaces that feel as good as they look.
-I focus on building **clean, interactive, and responsive** front-ends — from component architecture to the small animations that make a UI feel alive.
+I focus on building **clean, interactive, and responsive** front-ends from component architecture to the small animations that make a UI feel alive.
 
 </div>
 
@@ -59,25 +59,6 @@ I focus on building **clean, interactive, and responsive** front-ends — from c
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel&theme=dark" />
 
 </div>
-
----
-
-## 📊 Profile Summary
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?hdibudihardoyo&theme=github_dark" width="46%"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hdibudihardoyo&theme=github_dark" width="46%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hdibudihardoyo&theme=github_dark" width="46%"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hdibudihardoyo&theme=github_dark" width="94%"/>
-
-</div>
-
-> Widget dari [vn7n24fzkq02/github-profile-summary-cards](https://github.com/vn7n24fzkq02/github-profile-summary-cards) — otomatis update, tanpa perlu setup Action tambahan.
 
 ---
 
