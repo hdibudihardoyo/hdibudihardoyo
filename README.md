@@ -1,197 +1,146 @@
-<!-- ================= HEADER ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,25:1a0b2e,50:2d1b4e,75:1a0b2e,100:0a0a0f&height=300&section=header&text=Hadi%20Budi%20Hardoyo&fontSize=48&fontColor=e2e8f0&fontAlignY=40&desc=Frontend%20Developer%20%7C%20Indonesia%20%F0%9F%87%AE%F0%9F%87%A9&descSize=18&descAlignY=58&animation=fadeIn&stroke=a78bfa&strokeWidth=1" width="100%" />
-
 <div align="center">
 
-<a href="https://github.com/hdibudihardoyo">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=a78bfa&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=60&lines=%3E+crafting+pixel-perfect+UIs+%F0%9F%8E%A8;%3E+turning+Figma+dreams+into+code+%E2%9C%A8;%3E+obsessed+with+smooth+animations+%E2%9A%A1;%3E+React+%C2%B7+TypeScript+%C2%B7+Tailwind" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Hi%20There,%20I'm%20Hadi%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Informatics%20Engineering%20Student%20%7C%20Full-Stack%20%26%20AI%20Builder&descAlignY=55&descSize=18" width="100%"/>
+
+<br/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=650&lines=Informatics+Engineering+Student;Full-Stack+%26+Computer+Vision+Developer;Building+Research+Pipelines+in+Colab+%2F+Kaggle;Turning+Data+into+Decisions" alt="Typing SVG" />
 </a>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=hdibudihardoyo&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/hdibudihardoyo?style=for-the-badge&color=a78bfa&labelColor=0a0a0f" />
-<img src="https://img.shields.io/badge/status-open%20to%20work-22c55e?style=for-the-badge&labelColor=0a0a0f" />
-
 </div>
 
 <br/>
 
-<!-- ================= ABOUT ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
+<img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" width="100%"/>
 
-<table width="100%">
-<tr>
-<td width="60%" valign="top">
-
-### `whoami`
+## 🧠 About Me
 
 ```yaml
-name     : Hadi Budi Hardoyo
-role     : Frontend Developer
-focus    : UI/UX · Web Performance · Component Design
-stack    : React · TypeScript · Tailwind CSS
-based_in : Indonesia 🇮🇩
-status   : Open to collaborations ✅
-motto    : "If it looks bad, it IS bad."
+whoami:
+  name: "Hadi"
+  role: "Undergraduate — Informatics Engineering (Teknik Informatika)"
+  campus: "STMIK IKMI Cirebon"
+  location: "🇮🇩 Indonesia"
+  focus:
+    - "Computer Vision & Data Quality Auditing"
+    - "Full-Stack Web Development"
+    - "Applied Research & Academic Documentation"
+  currently_building:
+    - "🔬 IMDI (Indeks Masyarakat Digital Indonesia) clustering & transition analysis"
+    - "🚗 License-plate detection dataset — data-leakage benchmark study"
+    - "🎓 NFEducation — MEXT scholarship platform (Next.js)"
+    - "📦 Sendo Express — logistics & shipping frontend"
+  fun_fact: "I ship code AND the paper that explains it."
 ```
 
-- 🔭 Currently building interfaces that feel *alive*
-- 🌱 Leveling up: animation systems & design engineering
-- 💬 Ask me about: React performance, Figma → code workflows
-- 📫 Reach me: **hdibudihardoyo@gmail.com**
-- ⚡ Fun fact: I refactor components at 2 AM for fun
-
-</td>
-<td width="40%" align="center">
-
-<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" />
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ================= COMMIT LOG ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
-
-## 💬 Latest Commit Messages
-
-```bash
-$ git log --oneline --author="hdibudihardoyo"
-
-a3f91c2  fix: why is this centered on my screen but not on prod 😭
-d7e4b11  feat: add dark mode (finally, my eyes can rest)
-9c2a038  style: pixel-perfect padding after 2 hours of DevTools
-b84f2c7  refactor: this component was a cry for help, rebuilt it
-c1d903e  chore: remove console.log before the PR review 🫣
-e509f1a  hotfix: IE11 is not my problem anymore 🎉
-f208a3d  feat: responsive layout that actually responds
-```
-
-<br/>
-
-<!-- ================= TECH STACK ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
-
-## ⚡ Tech Arsenal
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma&theme=dark" /><br/><br/>
-<img src="https://skillicons.dev/icons?i=vite,nodejs,mongodb,postgresql,git,docker,vscode,python&theme=dark" />
+### 💡 A researcher's mind, a builder's hands.
+I don't just train models or write endpoints — I turn them into **complete, defensible pipelines**: notebook → analysis → report → presentation → deployment.
 
 </div>
 
-<br/>
+---
 
-<!-- ================= GITHUB METRICS ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
-
-## 📊 GitHub Metrics
+## ⚙️ Tech Stack
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=hdibudihardoyo&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=94a3b8&count_private=true&include_all_commits=true&rank_icon=github&card_width=420" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdibudihardoyo&layout=donut-vertical&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=94a3b8&langs_count=6" />
+### Languages & Core
+<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,php,java&theme=dark" />
 
-<br/>
+### Frameworks & Libraries
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,pytorch,tensorflow&theme=dark" />
 
-<img src="https://streak-stats.demolab.com?user=hdibudihardoyo&theme=transparent&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa&sideLabels=94a3b8&dates=4b5563&border_radius=10" width="65%" />
+### Data / ML / Research
+<img src="https://skillicons.dev/icons?i=pandas,sklearn,opencv,jupyter&theme=dark" />
 
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=hdibudihardoyo&theme=algolia&no-frame=true&no-bg=true&margin-w=12&margin-h=12&row=1&column=7" width="100%"/>
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,postman,vercel,mysql,mongodb&theme=dark" />
 
 </div>
 
-<br/>
+---
 
-<!-- ================= ACTIVITY GRAPH ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
-
-## 📈 Contribution Activity
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hdibudihardoyo&theme=react-dark&hide_border=true&bg_color=0d1117&color=a78bfa&line=a78bfa&point=f472b6&area=true&area_color=7c3aed" width="100%"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=8A2BE2&icon_color=8A2BE2&text_color=c9d1d9&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=8A2BE2&text_color=c9d1d9"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0D1117&stroke=8A2BE2&ring=8A2BE2&fire=B833FF&currStreakLabel=c9d1d9" width="48%"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=react-dark&hide_border=true&bg_color=0D1117&color=c9d1d9&line=8A2BE2&point=B833FF" width="95%"/>
+
 </div>
 
-<br/>
-
-<!-- ================= SNAKE (animated contribution graph) ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
+---
 
 ## 🐍 Contribution Snake
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/hdibudihardoyo/hdibudihardoyo/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </div>
 
-<br/>
+> **Setup note:** the snake animation needs a one-time GitHub Action.
+> Create `.github/workflows/snake.yml` in this repo with the [Platane/snk](https://github.com/Platane/snk) action — it auto-generates `github-contribution-grid-snake-dark.svg` on an `output` branch, which the image above points to.
 
-<!-- ================= SUMMARY CARDS ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
+---
 
-## 🗂 Profile Summary
+## 🚀 Featured Work
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hdibudihardoyo&theme=github_dark" width="100%" />
+| Project | Stack | Focus |
+|---|---|---|
+| **IMDI Clustering & Transition Analysis** | Python · Pandas · Scikit-learn | Clustering & transition analysis of Indonesia's Digital Society Index (BPS 2022–2025) |
+| **License Plate Detection — Data Leakage Study** | Python · OpenCV · CV Pipelines | Comparing data-leakage detection methods on a plate-detection dataset |
+| **NFEducation** | Next.js · React · Tailwind | MEXT scholarship information platform |
+| **Sendo Express** | Frontend / React | Logistics & shipping application UI |
 
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hdibudihardoyo&theme=github_dark" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hdibudihardoyo&theme=github_dark" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hdibudihardoyo&theme=github_dark&utcOffset=7" width="32%" />
+*(Swap in real repo links once pinned — GitHub renders pinned repos automatically below your profile.)*
 
 </div>
 
-<br/>
+---
 
-<!-- ================= BADGES ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
+## 📈 Activity Snapshot
 
-## 🎖 Holopin Badges
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7"/>
+</div>
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
 
-[![Holopin Board](https://holopin.me/hdibudihardoyo)](https://holopin.io/@hdibudihardoyo)
+<a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:YOUR_EMAIL@example.com">
+  <img src="https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://YOUR_PORTFOLIO_URL" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 </div>
 
 <br/>
-
-<!-- ================= CONNECT ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=a78bfa" />
-
-## 🤝 Let's Connect
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/hdibudihardoyo">
-  <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://instagram.com/hdibudihardoyo">
-  <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="mailto:hdibudihardoyo@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://yourportfolio.com">
-  <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-> *"The details are not the details. They make the design." — Charles Eames*
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=13&duration=3500&pause=1200&color=64748B&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by+%F0%9F%91%8B;Let's+build+something+great+together" />
-
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=8A2BE2&style=for-the-badge"/>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,25:1a0b2e,50:2d1b4e,75:1a0b2e,100:0a0a0f&height=150&section=footer&stroke=a78bfa&strokeWidth=1" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
+
+<div align="center">
+<i>"Code is the proof. The paper is the argument."</i>
+</div>
