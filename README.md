@@ -1,46 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Hi%20There,%20I'm%20Hadi%20Budi%20Hardoyo%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Front-End%20Software%20Developer%20%7C%20Informatics%20Engineering%20Student&descAlignY=55&descSize=18&descColor=ffffff" width="100%"/>
-
-<br/>
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&width=650&lines=Front-End+Software+Developer;React+%2F+Next.js+%2F+Tailwind+Enthusiast;Crafting+Interactive%2C+Research-Driven+UIs;Turning+Designs+into+Production+Code" alt="Typing SVG" />
 </a>
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" width="100%"/>
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&height=70&section=header&text=About%20Me&fontSize=28&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
-</div>
-
-```yaml
-whoami:
-  name: "Hadi Budi Hardoyo"
-  role: "Front-End Software Developer"
-  studying: "Informatics Engineering"
-  location: "🇮🇩 Indonesia"
-  focus:
-    - "Building interactive, responsive user interfaces"
-    - "React / Next.js component architecture"
-    - "Translating designs into clean, maintainable UI code"
-  sharpening_right_now:
-    - "🎯 Component-driven architecture at scale"
-    - "🎨 Motion & micro-interactions in the browser"
-    - "♿ Accessibility-first UI patterns"
-  fun_fact: "I care as much about the pixel as I do about the logic behind it."
-```
-
-<div align="center">
-
-### <span style="color:white">💡 Interfaces that feel as good as they look.</span>
-**I focus on building clean, interactive, and responsive front-ends — from component architecture to the small animations that make a UI feel alive.**
-
-</div>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&height=70&section=header&text=Tech%20Stack&fontSize=28&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
